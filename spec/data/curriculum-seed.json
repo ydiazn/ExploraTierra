@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "exploratierrra-curriculum-seed",
+  "language": "es-CU",
+  "status": "prototype",
+  "note": "Estructura basada en índices y capturas aportadas. No representa cobertura curricular completa ni contenido aprobado.",
+  "subjects": [
+    {
+      "id": "geography",
+      "title": "Geografía Física",
+      "sourceRefs": [
+        {
+          "id": "geo-book-2023",
+          "title": "Geografía Física, séptimo grado",
+          "publisher": "Editorial Pueblo y Educación",
+          "year": 2023,
+          "isbn": "978-959-13-4069-6 / 978-959-13-4330-7"
+        }
+      ],
+      "units": [
+        "Introducción",
+        "Representaciones geográficas",
+        "El planeta Tierra",
+        "La litosfera",
+        "La atmósfera",
+        "La hidrosfera",
+        "La biosfera"
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Historia Universal",
+      "sourceRefs": [
+        {
+          "id": "history-index-user-images",
+          "title": "Capturas del índice de Historia Universal de séptimo grado",
+          "locatorNote": "Capturas proporcionadas por el usuario; datos bibliográficos completos pendientes"
+        }
+      ],
+      "units": [
+        "Capítulo introductorio: estudio de la Historia Universal",
+        "La sociedad comunitaria",
+        "Sociedades de la Antigüedad: Egipto, Mesopotamia, India y China",
+        "Sociedades esclavistas: Grecia y Roma",
+        "Formación y auge del feudalismo en Europa occidental",
+        "Desarrollo desigual de Asia, África y América en el contexto medieval",
+        "Crisis y decadencia de la sociedad feudal y génesis del capitalismo"
+      ]
+    }
+  ],
+  "mapIndex": [
+    {
+      "id": "ancient-near-east",
+      "title": "Oriente Antiguo",
+      "accuracy": "schematic",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ancient-greece",
+      "title": "Grecia Antigua",
+      "accuracy": "schematic",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "italic-peninsula",
+      "title": "Península Itálica",
+      "accuracy": "schematic",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "mediterranean-basin",
+      "title": "Cuenca del Mediterráneo",
+      "accuracy": "schematic",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "carolingian-empire",
+      "title": "Imperio Carolingio",
+      "accuracy": "schematic",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "cuban-archipelago",
+      "title": "Archipiélago cubano",
+      "accuracy": "schematic",
+      "editorialStatus": "draft"
+    }
+  ],
+  "missions": [
+    {
+      "id": "demo-nile-territory",
+      "title": "El Nilo y el territorio egipcio",
+      "subject": "integrated",
+      "editorialStatus": "draft",
+      "estimatedMinutes": 8,
+      "difficulty": 1,
+      "learningObjectives": [
+        "Localizar el territorio egipcio en un mapa validado",
+        "Relacionar el medio geográfico con el desarrollo de la sociedad egipcia, según el contenido revisado"
+      ],
+      "sourceRefs": [
+        "history-index-user-images",
+        "geo-book-2023"
+      ],
+      "note": "Misión de demostración. Completar y revisar con el libro de Historia y las páginas correspondientes de Geografía antes de publicarla.",
+      "activities": []
+    }
+  ]
+}

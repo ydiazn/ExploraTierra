@@ -1,0 +1,25 @@
+# OpenSpec project configuration
+schema: spec-driven
+context: |
+  Proyecto ExploraTierra: PWA educativa en español para Geografía Física e Historia Universal de 7.º grado en Cuba.
+  Escribir los artefactos y documentación en español. Mantener trazabilidad curricular y distinguir contenido validado de ejemplos.
+  Priorizar Android de gama baja, funcionamiento offline-first, privacidad por defecto y accesibilidad.
+  Para Google AI Studio Build mode, preferir React + TypeScript en cliente; evitar backend y servicios externos para el MVP.
+rules:
+  proposal:
+    - Mantener el alcance verificable y explicar el valor educativo.
+  specs:
+    - Escribir requisitos observables con MUST/SHALL y escenarios Given/When/Then.
+    - No incluir datos históricos no respaldados por las fuentes curriculares proporcionadas.
+  design:
+    - Documentar decisiones para dispositivos modestos y conectividad intermitente.
+    - No depender de APIs externas para la experiencia principal.
+  tasks:
+    - Cada tarea debe incluir una forma concreta de verificación.
+operations:
+  apply:
+    guidance:
+      - Inspeccionar el proyecto y los archivos existentes antes de editar.
+      - Implementar en incrementos pequeños; ejecutar build, lint y pruebas tras cada fase.
+      - No marcar tareas completadas sin evidencia de ejecución o prueba manual reproducible.
+      - Si una función no puede verificarse en el entorno, declararla pendiente en lugar de simular que funciona.
